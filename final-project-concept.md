@@ -2,7 +2,7 @@ For my final project I would like to build a marionette of an anhinga, that resp
 
 The anhinga is a water bird, with a long neck and pointy beak.
 
-![Image Credit: http://iheartfloridabirds.blogspot.com/2012/08/cormorants-anhingas.html](http://iheartfloridabirds.blogspot.com/2012/08/cormorants-anhingas.html)
+![Image Credit: http://iheartfloridabirds.blogspot.com/2012/08/cormorants-anhingas.html](https://github.com/AMJ00/final-project/blob/master/11-27-11viera%20wetlands%20anhinga%20drying2.jpg)
 
 One of its impressive behaviors is that it sits out in the sun with its wings spread, to dry off its feathers after diving for food.  I first encountered one sitting in this pose, very still, on a sunny morning in the Everglades.  
 
