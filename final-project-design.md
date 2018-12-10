@@ -1,6 +1,8 @@
-Here is 
+The diagram below gives an overview of the proposed structure of the bird marionette, as well as the attachment points to control it:
 
 ![overview 1](https://github.com/AMJ00/final-project/blob/master/IMG_7006.jpg)
+
+Here is a view of the support structure that will hold the motors as well as supporting the marionette:
 
 ![overview 2](https://github.com/AMJ00/final-project/blob/master/IMG_7009.jpg)
 
