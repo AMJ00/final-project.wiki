@@ -1,3 +1,5 @@
+11.26.18
+
 The diagram below gives an overview of the proposed structure of the bird marionette, as well as the attachment points to control it:
 
 ![overview 1](https://github.com/AMJ00/final-project/blob/master/IMG_7006.jpg)
@@ -16,8 +18,16 @@ And I thought the hinge controlling the boom arm on the mic stand could be used 
 
 ![motor 2](https://github.com/AMJ00/final-project/blob/master/IMG_7005.jpg)
 
-Here is my original plan to map out the space in front of the bird puppet, using several proximity sensors.  The idea was that the user could throw a plastic fish into a plastic pool in front of the bird, and the readings of the proximity sensors, mapped out more or less along X and Y coordinates, could be used to determine the approximate location of the fish.  The motors could then drive the bird's head toward that area of the floor. Theoretically i thought it should work, but Andy raised concerns that it would be too difficult to accomplish in practice:
+12.4.18
+
+When we workshopped our concepts in class before Thanksgiving, I got the impression that my original idea to have the bird respond when someone approached it was kinda played-out and boring.  Apparently this is a common response now in Halloween decorations.  I didn't make this connection in spite of Halloween just having passed, but, I didn't want my bird to be boring!  So I spent the week working on a new idea for user response.
+
+The diagram below shows a series of proximity sensors positioned to cover a ~3ft diameter space in front of the bird puppet.  The idea was that the user could throw a plastic fish into a plastic pool in front of the bird, and the readings of the proximity sensors, mapped out more or less along X and Y coordinates, could be used to determine the approximate location of the fish.  The motors could then drive the bird's head toward that area of the floor.  The user interaction would then be more of a game that the user could play with the bird, making the bird's responses more varied, and better attuned to specific action on the part of the user.
 
 ![pond](https://github.com/AMJ00/final-project/blob/master/IMG_7001.jpg)
+
+Theoretically i thought this should work, but Andy raised concerns that it would be too difficult to accomplish in practice.  We agreed that a compromise between my original idea and the second idea would be more realistic to accomplish.
+
+
 
 
