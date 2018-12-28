@@ -38,4 +38,6 @@ Andy had also recommended I buy a motor shield to operate the servos.  Unfortuna
 
 ![](https://github.com/AMJ00/final-project/blob/master/IMG_7108.jpg)
 
+Top view of gear that winds fishing line to extend and retract:
+
 ![](https://github.com/AMJ00/final-project/blob/master/IMG_7109.jpg)
