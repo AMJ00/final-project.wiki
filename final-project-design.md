@@ -26,8 +26,16 @@ The diagram below shows a series of proximity sensors positioned to cover a ~3ft
 
 ![pond](https://github.com/AMJ00/final-project/blob/master/IMG_7001.jpg)
 
-Theoretically i thought this should work, but Andy raised concerns that it would be too difficult to accomplish in practice.  We agreed that a compromise between my original idea and the second idea would be more realistic to accomplish.
+Theoretically i thought this should work, but Andy raised concerns that it would be too difficult to accomplish in practice.  In particular he was concerned that the proximity sensors weren't precise enough to provide the kinds of measurements I'd need to map out the space in the fake pond.  We agreed that a compromise between my original idea and the second idea would be better to pursue within the limited time frame of the semester.  
 
+Because materials have to be ordered online and my time frame was limited, I had already purchased multiple proximity sensors.  I thought I could still use them to direct the "attention" of the bird towards human action, by arranging them in an arc, and using each sensor to cue a specific position for a servo motor that controlled the bird's head:
 
+![](https://github.com/AMJ00/final-project/blob/master/IMG_7112.jpg)
 
+![](https://github.com/AMJ00/final-project/blob/master/IMG_7114.jpg)
 
+Andy had also recommended I buy a motor shield to operate the servos.  Unfortunately I didn't realize Adafruit sold multiple models of shields that work with servo motors, so I bought one that was only capable of controlling two motors.  Below are sketches of the designs I came up with to run the mechanics of the bird with just two motors: 
+
+![](https://github.com/AMJ00/final-project/blob/master/IMG_7108.jpg)
+
+![](https://github.com/AMJ00/final-project/blob/master/IMG_7109.jpg)
