@@ -1,10 +1,10 @@
 Links to the right for concept/design/questions at various stages.
 
-![](https://github.com/AMJ00/final-project/blob/master/IMG_7240.HEIC)
+![](https://github.com/AMJ00/final-project/blob/master/IMG_7240.jpg)
 
-![](https://github.com/AMJ00/final-project/blob/master/IMG_7241.HEIC)
+![](https://github.com/AMJ00/final-project/blob/master/IMG_7241.jpg)
 
-![](https://github.com/AMJ00/final-project/blob/master/IMG_7242.HEIC)
+![](https://github.com/AMJ00/final-project/blob/master/IMG_7242.jpg)
 
 ![](https://github.com/AMJ00/final-project/blob/master/IMG_3689.JPG)
 
