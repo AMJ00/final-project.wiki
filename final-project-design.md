@@ -34,10 +34,16 @@ Because materials have to be ordered online and my time frame was limited, I had
 
 ![](https://github.com/AMJ00/final-project/blob/master/IMG_7114.jpg)
 
-Andy had also recommended I buy a motor shield to operate the servos.  Unfortunately I didn't realize Adafruit sold multiple models of shields that work with servo motors, so I bought one that was only capable of controlling two motors.  Below are sketches of the designs I came up with to run the mechanics of the bird with just two motors: 
+Andy had also recommended I buy a motor shield to operate the servos.  Unfortunately when I did a search on the Adafruit site for "servo motor shield", I was directed to a shield that was only capable of controlling two motors.  Apparently Adafruit sells multiple models of shields, one of which works with far more servo motors, but I didn't realize this, nor was it clear from the product description.  So I bought the wrong one, and then had to redesign the project to work with only two of the many servos I had also already purchased.  Below are sketches of the designs I came up with to run the mechanics of the bird with just two motors: 
 
 ![](https://github.com/AMJ00/final-project/blob/master/IMG_7108.jpg)
 
 Top view of gear that winds fishing line to extend and retract:
 
 ![](https://github.com/AMJ00/final-project/blob/master/IMG_7109.jpg)
+
+In spite of these setbacks, the mechanical dimension of the bird worked well.  I was able to get the wings to flap and the head to move back and forth, and I thought the marionette structure worked well to make the motion puppetlike rather than robotic.
+
+[Here is a version of the code](https://github.com/AMJ00/final-project/blob/master/anhinga_12.12.18_notinteractive.ino) that makes the bird move, but doesn't include interactivity.
+
+The thing that I really got stuck on were the proximity sensors.  
