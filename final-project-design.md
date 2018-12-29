@@ -26,13 +26,15 @@ The diagram below shows a series of proximity sensors positioned to cover a ~3ft
 
 ![pond](https://github.com/AMJ00/final-project/blob/master/IMG_7001.jpg)
 
-Theoretically i thought this should work, but Andy raised concerns that it would be too difficult to accomplish in practice.  In particular he was concerned that the proximity sensors weren't precise enough to provide the kinds of measurements I'd need to map out the space in the fake pond.  We agreed that a compromise between my original idea and the second idea would be better to pursue within the limited time frame of the semester.  
+Theoretically i thought this should work, but Andy raised concerns that it would be too difficult to accomplish in practice.  In particular he was concerned that the proximity sensors weren't precise enough to provide the kinds of measurements I'd need to map out the space in the fake pond.  We agreed that a compromise between my original idea and the second idea would be better to pursue within the limited time frame of the semester. 
 
 Because materials have to be ordered online and my time frame was limited, I had already purchased multiple proximity sensors.  I thought I could still use them to direct the "attention" of the bird towards human action, by arranging them in an arc, and using each sensor to cue a specific position for a servo motor that controlled the bird's head:
 
 ![](https://github.com/AMJ00/final-project/blob/master/IMG_7112.jpg)
 
 ![](https://github.com/AMJ00/final-project/blob/master/IMG_7114.jpg)
+
+12.11.18 
 
 Andy had also recommended I buy a motor shield to operate the servos.  Unfortunately when I did a search on the Adafruit site for "servo motor shield", I was directed to a shield that was only capable of controlling two motors.  Apparently Adafruit sells multiple models of shields, one of which works with far more servo motors, but I didn't realize this, nor was it clear from the product description.  So I bought the wrong one, and then had to redesign the project to work with only two of the many servos I had also already purchased.  Below are sketches of the designs I came up with to run the mechanics of the bird with just two motors: 
 
@@ -46,4 +48,4 @@ In spite of these setbacks, the mechanical dimension of the bird worked well.  I
 
 [Here is a version of the code](https://github.com/AMJ00/final-project/blob/master/anhinga_12.12.18_notinteractive.ino) that makes the bird move, but doesn't include interactivity.
 
-The thing that I really got stuck on were the proximity sensors.  
+The thing that I really got stuck on were the proximity sensors.  I just couldn't get consistent readings out of them.  I couldn't even discern a pattern for their wrongness.  At one point I was getting readings within the expected range that seemed to respond to proximity, bu they only worked some of the time.  A discussion forum suggested I might need to try an independent power source, so I bought some separate batter packs, and wired them to the sensors.  The packs held 4 AA batteries, for a total of 4.8V.  This is about the same amount of power they should have been getting from the Arduino, and within the recommended range, but when I examined their readings on the serial monitor they showed high spikes in current, followed by a slow decline, and then repeated that cycle until I got nervous I might be damaging them, and unplugged them from the power source.
